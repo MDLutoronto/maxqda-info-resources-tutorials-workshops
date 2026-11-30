@@ -37,13 +37,11 @@ Embedded below are recordings of our live workshops on MAXQDA:
 
 <iframe width="560" height="315" src="https://play.library.utoronto.ca/embed/6389a932680dd5db0e73aa15709357e2" frameborder="0" allowfullscreen> iframe not supported </iframe>
 
-[Introduction to Using MAXQDA & AI for Qualitative Data Analysis: Part 3](https://play.library.utoronto.ca/watch/4c7963e2283d3d7d5b7ee5e49ccd1622)
+[Using MAXQDA & AI for Qualitative Data Analysis](https://play.library.utoronto.ca/watch/528e2e125adee686e4e19a2f61a7fd7b)
 
-* [Slides](https://uoft.me/MAXQDA3slides)
+* [Slides](https://go.utlib.ca/aimaxqdaslides) 
 
-**Note that access to MAXQDA has changed since this workshop was recorded. Now faculty, staff, and students have access to a MAXQDA license for their own personal use, along with access to MAXQDA's Premium AI-Assist. See our [Getting MAXQDA](https://mdlutoronto.github.io/maxqda-getting/) tutorial for more details.** 
-
-<iframe width="560" height="315" src="https://play.library.utoronto.ca/embed/4c7963e2283d3d7d5b7ee5e49ccd1622" frameborder="0" allowfullscreen> iframe not supported </iframe>
+<iframe width="560" height="315" src="https://play.library.utoronto.ca/embed/528e2e125adee686e4e19a2f61a7fd7b" frameborder="0" allowfullscreen> iframe not supported </iframe>
 
 [Comparing NVivo vs MAXQDA](https://play.library.utoronto.ca/watch/bec038d36d975fb41e1e303095126d37)
 
